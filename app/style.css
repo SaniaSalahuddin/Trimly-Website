@@ -1,0 +1,62 @@
+.animated-txt {
+  font-size: 25px;
+  font-weight: 700;
+  min-width: 280px;
+  position: relative;
+ 
+}
+
+/* Text that changes */
+.animated-txt span::before {
+  content: "Shorten your links in seconds.";
+  color: #1e0853;
+  animation: words 20s infinite;
+}
+
+/* Typing cursor effect */
+.animated-txt span::after {
+  content: "";
+  position: absolute;
+  width: calc(100% + 32px);
+  height: 100%;
+  background-color: #e9d5ff; /* background of page (so it looks like erasing) */
+  border-left: 2px solid #ff7f50;
+  right: -8px;
+  animation: typing 20s steps(32) infinite,
+             cursor .8s step-end infinite;
+}
+
+@keyframes cursor {
+  to {
+   border-left: 2px solid #ff7f50;
+  }
+}
+
+/* Rotate the words */
+@keyframes words {
+  0%, 20% {
+    content: "Shorten your links in seconds.";
+  }
+  21%, 40% {
+    content: "Share smarter, not longer.";
+  }
+  41%, 60% {
+    content: "Clean. Simple. Powerful.";
+  }
+  61%, 80% {
+    content: "Track clicks. Grow faster.";
+  }
+  81%, 100% {
+    content: "Your links, your brand.";
+  }
+}
+
+/* Typing effect */
+@keyframes typing {
+  10%,15%,30%,35%,50%,55%,70%,75%,90%,95% {
+    width: 0;
+  }
+  5%,20%,25%,40%,45%,60%,65%,80%,85%,100%{
+    width: calc(100% + 32px);
+  }
+}
