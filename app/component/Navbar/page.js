@@ -1,4 +1,5 @@
 "use client"
+import Image from "next/image";
 import React, { useState } from "react";
 import Link from "next/link";
 
@@ -12,7 +13,7 @@ const Navbar = () => {
         {/* Logo */}
         <div className="logo flex gap-4">
           <div className="img">
-          <img  className='w-[45px] h-[45px] invert-100' src="/data.png"></img></div>
+          <Image  className='w-[45px] h-[45px] invert-100' src="/data.png"></Image></div>
           <div className="head"><Link href="/">
             <h1 className="text-4xl font-bold hover:text-purple-200 font-sans">
             Trimly

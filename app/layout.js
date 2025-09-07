@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "./component/Navbar/page";
 import Footer from "./component/Footer/page";
+import Script from "next/script";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -26,7 +27,10 @@ export default function RootLayout({ children }) {
         <Navbar/>
         {children}
         <Footer/>
-        <script src="https://cdn.lordicon.com/lordicon.js"></script>
+       <Script
+          src="https://cdn.lordicon.com/lordicon.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

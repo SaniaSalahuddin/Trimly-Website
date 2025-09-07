@@ -33,7 +33,7 @@ export default function Home() {
 
 </div>
        <div className='flex items-center justify-center'>
-          <img className="mix-blend-darken object-fit" src="https://static.vecteezy.com/system/resources/thumbnails/004/154/417/small_2x/teamwork-or-team-building-office-business-meeting-conference-and-brainstorming-annual-report-and-statistics-graphics-discussion-and-planning-in-flat-style-free-vector.jpg"></img>  
+          <Image className="mix-blend-darken object-fit" src="https://static.vecteezy.com/system/resources/thumbnails/004/154/417/small_2x/teamwork-or-team-building-office-business-meeting-conference-and-brainstorming-annual-report-and-statistics-graphics-discussion-and-planning-in-flat-style-free-vector.jpg"></Image>  
         </div>
     </div>
   );
